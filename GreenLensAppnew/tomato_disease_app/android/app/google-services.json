@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "479873939093",
+    "project_id": "greenlens-6163a",
+    "storage_bucket": "greenlens-6163a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:479873939093:android:4d16a389bd5fd10a9d4d9c",
+        "android_client_info": {
+          "package_name": "com.example.tomato_disease_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAbD6alrt-vwXPdoTbcrJ8cYU3klswYTDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
